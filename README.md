@@ -313,7 +313,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/Mansi-3s/Part_01-D2C-Customer-Churn.git
-cd d2c-customer-churn-analysis
+cd Part_01-D2C-Customer-Churn
 ```
 
 Install dependencies:
